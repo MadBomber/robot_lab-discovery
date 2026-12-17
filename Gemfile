@@ -13,6 +13,7 @@ gem "flog"
 gem "reek"
 gem "rubocop"
 
-gem "minitest", "~> 5.16"
+gem "minitest"
+gem "minitest-mock" # minitest 6 no longer bundles stub/Mock
 gem "minitest-reporters"
 gem "simplecov", require: false
