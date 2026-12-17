@@ -54,7 +54,7 @@ RobotLab::Discovery.validate_capabilities!(["a,b"])               # raises Argum
 | Constant | Value | Meaning |
 |---|---|---|
 | `SERVICE_TYPE` | `"_robot-lab._tcp.local."` | the one DNS-SD service type every robot registers under, regardless of name or capabilities |
-| `VERSION` | `"0.6.1"` | the gem version; also written into every TXT record as `v=` |
+| `VERSION` | `"0.6.4"` | the gem version; also written into every TXT record as `v=` |
 
 ```ruby
 RobotLab::Discovery::SERVICE_TYPE  # => "_robot-lab._tcp.local."

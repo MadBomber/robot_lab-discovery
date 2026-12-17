@@ -16,7 +16,7 @@ ZeroConf::Service                       ZeroConf.browse("_robot-lab._tcp.local."
   host:         my-server.local           → Result(name, hostname, port, path,
   port:         9292                                capabilities, url)
   TXT:          p=/headline
-                v=0.6.1
+                v=0.6.4
                 c=writing,research
   subtypes:     _writing._sub._robot-lab._tcp.local.
                 _research._sub._robot-lab._tcp.local.
