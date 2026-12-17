@@ -2,6 +2,7 @@
 
 ### Changed
 
+- Requires `robot_lab` 0.6.3 or newer (adds the `RobotLab::Delegate` tool and binds each tool in a robot's `local_tools` to that robot on every run).
 - **`require "robot_lab/discovery"` now requires core `robot_lab`** and always registers the `:discovery` extension. Registration previously happened only when `robot_lab` had been required first.
 - **`Advertiser#start` waits for the service to announce** (up to `timeout:` seconds, default `Advertiser::START_TIMEOUT` = 5) and re-raises an error raised on the service thread while it was starting, instead of returning immediately and hiding the failure until `stop`. An error raised after startup is available from the new `Advertiser#error`.
 - **`Advertiser.new` validates capabilities** via the new `RobotLab::Discovery.validate_capabilities!`: a capability containing a comma, or with no ASCII letter or digit, raises `ArgumentError`.
